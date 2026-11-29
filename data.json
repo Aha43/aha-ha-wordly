@@ -712,7 +712,10 @@
     {
       "month": "2026-11",
       "title": "November 2026",
-      "resume": "",
+      "resume": {
+        "en": "Arne takes November 11–7, his first title since July and the end of Harald's three-season run. Harald led 3–1 after the first week and it was still level at 5–5 on Nov 17, but Arne won six of the last eight decisive games — including LANDE on the very first guess on Nov 27, the first hole-in-one of the rivalry — and clinched with two days to spare. Twelve of the thirty games were ties, and Arne finished +9 on spread, averaging 4.0 attempts to Harald's 4.3.",
+        "no": "Arne tar november 11–7, hans første tittel siden juli og slutten på Haralds rekke med tre sesonger på rad. Harald ledet 3–1 etter den første uken, og det sto fortsatt 5–5 den 17. november, men Arne vant seks av de åtte siste kampene som fikk en vinner — blant dem LANDE på aller første forsøk 27. november, duellens første blinkskudd — og sikret tittelen med to dager igjen. Tolv av de tretti kampene endte uavgjort, og Arne endte på +9 i differanse med et snitt på 4,0 forsøk mot Haralds 4,3."
+      },
       "games": [
         { "date": "Nov 1", "word": "FORDI", "a": 4, "h": 3,
           "shout": {
@@ -858,6 +861,11 @@
           "shout": {
             "en": "A clean bill of health for both — HELSE in 5 apiece is tie number twelve, and with the title already in the bag Arne's 10–7 lead and +8 spread are in fine condition. 🩺",
             "no": "Friskmeldt begge to — HELSE på 5 forsøk hver gir uavgjort nummer tolv, og med sesongen allerede i boks har Arnes 10–7-ledelse og +8 i differanse helsa i behold. 🩺"
+          } },
+        { "date": "Nov 30", "word": "SJØEN", "a": 6, "h": "X",
+          "shout": {
+            "en": "Rough seas to end the month — Arne just makes it ashore with SJØEN on the sixth and final guess while Harald goes overboard, sealing November 11–7 on wins with a +9 spread. 🌊👑",
+            "no": "Høy sjø i sesongavslutningen — Arne karrer seg i land med SJØEN på sjette og siste forsøk mens Harald går over bord, og dermed ender november 11–7 på seire med +9 i differanse. 🌊👑"
           } }
       ]
     }
