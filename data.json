@@ -868,6 +868,18 @@
             "no": "Høy sjø i sesongavslutningen — Arne karrer seg i land med SJØEN på sjette og siste forsøk mens Harald går over bord, og dermed ender november 11–7 på seire med +9 i differanse. 🌊👑"
           } }
       ]
+    },
+    {
+      "month": "2026-12",
+      "title": "December 2026",
+      "resume": "",
+      "games": [
+        { "date": "Dec 1", "word": "KIKKE", "a": 5, "h": 4,
+          "shout": {
+            "en": "Harald sneaks a peek behind the first door of the advent calendar — KIKKE in 4 to Arne's 5, and the December race opens 1–0 to the challenger. 👀🎄",
+            "no": "Harald tjuvkikker bak første luke i julekalenderen — KIKKE på 4 mot Arnes 5, og dermed åpner desember 1–0 til utfordreren. 👀🎄"
+          } }
+      ]
     }
   ]
 }
