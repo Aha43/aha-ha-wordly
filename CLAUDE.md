@@ -29,12 +29,13 @@ plus special days (Halloween, Christmas, New Year, Easter, 17. mai, St. Hans),
 and a permanent marker on any game played on one of those days. Nothing to
 maintain — append `?d=YYYY-MM-DD` to the URL to preview another day's theme.
 
-December seasons also get an advent calendar (doors 1–24) in the season card. A
+December seasons also get a Christmas & New Year calendar (doors 1–31, still
+called "advent" in file and section names) in the season card. A
 door opens automatically once that day's game is in `data.json` — coloured by
 the winner, showing the score, click for the shoutout. Nothing to maintain.
 
 Each door can also hold a multiple-choice quiz question, read from `advent.json`
-(keyed by season month, 24 entries, bilingual like shoutouts; `a` is the index
+(keyed by season month, 31 entries, bilingual like shoutouts; `a` is the index
 of the right option). A question becomes available on its date, and answers are
 remembered per browser only (localStorage). The shared quiz standings come
 from the season's `quiz` object in `data.json` — see *Logging an advent quiz
@@ -91,7 +92,7 @@ batch in one go.
 
 0. `git pull` first.
 1. Add the door to the December season's `quiz` object in `data.json`
-   (`true` = right, `false` = wrong; key = door number 1–24). If only one
+   (`true` = right, `false` = wrong; key = door number 1–31). If only one
    player's result is known, log just that key (`{ "a": true }`) and fill in
    the other when it arrives — the page shows `–` for the missing one:
 

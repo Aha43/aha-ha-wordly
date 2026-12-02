@@ -160,7 +160,7 @@
   .season-title .theme-mark { font-size: 1rem; letter-spacing: normal; }
   .game .daymark { margin-left: 5px; font-size: .78rem; }
 
-  /* ---- advent calendar: December seasons only, one Wordle-style tile per day 1–24 ---- */
+  /* ---- advent calendar: December seasons only, one Wordle-style tile per day 1–31 ---- */
   .advent { margin: 0 0 14px; }
   .advent .msec { margin-bottom: 7px; }
   .doors { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
@@ -179,6 +179,8 @@
   .door.d-harald { background: var(--harald); }
   .door.d-tie { background: var(--tie); }
   .door.sel { outline: 2px solid var(--txt); outline-offset: 1px; }
+  .doors .door:last-child { grid-column: 1 / -1; aspect-ratio: auto; min-height: 46px; }   /* door 31 */
+  .doors .door.shut:last-child::after { content: "\1F386"; margin-left: 8px; }
 
   .quiz .qgame { color: var(--dim); font-size: .82rem; margin: -6px 0 14px; }
   .quiz .qq { font-size: 1rem; font-weight: 600; margin: 0 0 12px; }
@@ -230,7 +232,7 @@ const I18N = {
         avgLbl: "Avg", solvedLbl: "Solved", titles: "Titles", bestRun: "Best run",
         curRun: n => n ? `On a run of ${n} straight win${n > 1 ? "s" : ""}` : "No winning run going",
         distTitle: "Guess distribution", bySeason: "By season · W–T–L", failLbl: "X",
-        advent: "Advent calendar", door: n => `Door ${n}`, qRight: "Correct!", qWrong: "Wrong!",
+        advent: "Christmas & New Year calendar", door: n => `Door ${n}`, qRight: "Correct!", qWrong: "Wrong!",
         cats: { geo: "\ud83c\udf0d Geography", fotball: "\u26bd English football", rock: "\ud83c\udfb8 Rock \u201960s\u2013\u201990s" },
         greet: { halloween: "Boo! Happy Halloween", christmas: "Merry Christmas",
                  newyear: "Happy New Year", easter: "Happy Easter",
@@ -247,7 +249,7 @@ const I18N = {
         avgLbl: "Snitt", solvedLbl: "Løst", titles: "Titler", bestRun: "Beste rekke",
         curRun: n => n ? `Inne i en rekke på ${n} strake seier${n > 1 ? "e" : ""}` : "Ingen seiersrekke på gang",
         distTitle: "Fordeling av forsøk", bySeason: "Per sesong · S–U–T", failLbl: "X",
-        advent: "Julekalender", door: n => `Luke ${n}`, qRight: "Riktig!", qWrong: "Feil!",
+        advent: "Jule- og nyttårskalender", door: n => `Luke ${n}`, qRight: "Riktig!", qWrong: "Feil!",
         cats: { geo: "\ud83c\udf0d Geografi", fotball: "\u26bd Engelsk fotball", rock: "\ud83c\udfb8 Rock 60\u201390" },
         greet: { halloween: "Bø! God halloween", christmas: "God jul",
                  newyear: "Godt nytt år", easter: "God påske",
@@ -379,7 +381,7 @@ function shoutHTML(season, gi) {
   return `${back}<b>📣 ${esc(g.date)} · ${esc(g.word)}:</b> ${txt}`;
 }
 
-/* Advent calendar for a December season: doors 1–24. A door opens once that day's game
+/* Christmas & New Year calendar for a December season: doors 1–31. A door opens once that day's game
    is logged — coloured by the winner, showing the score — and clicking it shows the shoutout.
    If advent.json has questions for the season, each door also holds a quiz question, available
    from its date; answers are remembered per browser in localStorage. */
@@ -403,7 +405,7 @@ function adventHTML(season, si, selIdx) {
     if (MONTHS[p[0]] === 12 && +p[1]) byDay[+p[1]] = gi;
   });
   let doors = "", right = 0, done = 0;
-  for (let d = 1; d <= 24; d++) {
+  for (let d = 1; d <= 31; d++) {
     const gi = byDay[d];
     const q = gi !== undefined || doorUnlocked(season, d) ? quizOf(season, d) : null;
     let qm = "";

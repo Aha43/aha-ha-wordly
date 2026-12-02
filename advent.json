@@ -464,6 +464,147 @@
     "en": "Wizzard's “I Wish It Could Be Christmas Everyday” came out the same year but stalled at number four. Merry Christmas!",
     "no": "Wizzards «I Wish It Could Be Christmas Everyday» kom samme år, men stoppet på fjerdeplass. God jul!"
    }
+  },
+  {
+   "cat": "geo",
+   "q": {
+    "en": "Christmas Island in the Indian Ocean belongs to which country?",
+    "no": "Hvilket land tilhører Christmasøya i Indiahavet?"
+   },
+   "opts": [
+    {
+     "en": "United Kingdom",
+     "no": "Storbritannia"
+    },
+    "Indonesia",
+    "Australia",
+    "New Zealand"
+   ],
+   "a": 2,
+   "fact": {
+    "en": "It got its name when Captain William Mynors sailed past on Christmas Day 1643.",
+    "no": "Øya fikk navnet da kaptein William Mynors seilte forbi første juledag i 1643."
+   }
+  },
+  {
+   "cat": "fotball",
+   "q": {
+    "en": "Boxing Day 1963 produced 66 goals in ten top-flight matches. By what score did Fulham beat Ipswich Town?",
+    "no": "Andre juledag 1963 ble det scoret 66 mål i ti kamper i toppdivisjonen. Hvor mye slo Fulham Ipswich Town med?"
+   },
+   "opts": [
+    "7–0",
+    "10–1",
+    "8–2",
+    "9–3"
+   ],
+   "a": 1,
+   "fact": {
+    "en": "The same afternoon Blackburn won 8–2 away at West Ham and Burnley beat Manchester United 6–1.",
+    "no": "Samme ettermiddag vant Blackburn 8–2 borte mot West Ham, og Burnley slo Manchester United 6–1."
+   }
+  },
+  {
+   "cat": "rock",
+   "q": {
+    "en": "Which Queen song was the UK Christmas number one twice — in 1975 and again in 1991?",
+    "no": "Hvilken Queen-låt toppet den britiske julelista to ganger — i 1975 og igjen i 1991?"
+   },
+   "opts": [
+    "We Are the Champions",
+    "Somebody to Love",
+    "Under Pressure",
+    "Bohemian Rhapsody"
+   ],
+   "a": 3,
+   "fact": {
+    "en": "It returned to the top after Freddie Mercury's death in November 1991.",
+    "no": "Den gikk til topps igjen etter at Freddie Mercury døde i november 1991."
+   }
+  },
+  {
+   "cat": "geo",
+   "q": {
+    "en": "Which is the deepest lake in the world?",
+    "no": "Hva er verdens dypeste innsjø?"
+   },
+   "opts": [
+    {
+     "en": "Lake Baikal",
+     "no": "Bajkalsjøen"
+    },
+    {
+     "en": "Lake Tanganyika",
+     "no": "Tanganyikasjøen"
+    },
+    {
+     "en": "Lake Superior",
+     "no": "Øvresjøen (Lake Superior)"
+    },
+    {
+     "en": "The Caspian Sea",
+     "no": "Kaspihavet"
+    }
+   ],
+   "a": 0,
+   "fact": {
+    "en": "Baikal in Siberia is more than 1,600 m deep and holds about a fifth of the world's unfrozen fresh water.",
+    "no": "Bajkalsjøen i Sibir er over 1600 meter dyp og rommer rundt en femtedel av verdens ufrosne ferskvann."
+   }
+  },
+  {
+   "cat": "fotball",
+   "q": {
+    "en": "Which club — the “Crazy Gang” — shocked Liverpool in the 1988 FA Cup final?",
+    "no": "Hvilken klubb — «The Crazy Gang» — sjokkerte Liverpool i FA-cupfinalen i 1988?"
+   },
+   "opts": [
+    "Coventry City",
+    "Luton Town",
+    "Wimbledon",
+    "Watford"
+   ],
+   "a": 2,
+   "fact": {
+    "en": "Lawrie Sanchez scored the only goal, and Dave Beasant became the first goalkeeper to save a penalty in a Wembley FA Cup final.",
+    "no": "Lawrie Sanchez scoret kampens eneste mål, og Dave Beasant ble den første keeperen som reddet en straffe i en FA-cupfinale på Wembley."
+   }
+  },
+  {
+   "cat": "rock",
+   "q": {
+    "en": "Which band released the album “London Calling” in 1979?",
+    "no": "Hvilket band ga ut albumet «London Calling» i 1979?"
+   },
+   "opts": [
+    "Sex Pistols",
+    "The Clash",
+    "The Jam",
+    "The Damned"
+   ],
+   "a": 1,
+   "fact": {
+    "en": "The cover — Paul Simonon smashing his bass — is a nod to Elvis Presley's debut album.",
+    "no": "Omslaget — Paul Simonon som knuser bassen sin — er et nikk til Elvis Presleys debutalbum."
+   }
+  },
+  {
+   "cat": "geo",
+   "q": {
+    "en": "Which country is the first in the world to ring in the New Year?",
+    "no": "Hvilket land er først i verden til å feire nyttår?"
+   },
+   "opts": [
+    "New Zealand",
+    "Fiji",
+    "Japan",
+    "Kiribati"
+   ],
+   "a": 3,
+   "fact": {
+    "en": "Kiribati's Line Islands are on UTC+14 — the earliest time zone on Earth. Happy New Year!",
+    "no": "Linjeøyene i Kiribati ligger i UTC+14 — den tidligste tidssonen på jorda. Godt nytt år!"
+   }
   }
  ]
 }
