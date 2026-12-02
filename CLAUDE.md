@@ -36,9 +36,10 @@ the winner, showing the score, click for the shoutout. Nothing to maintain.
 Each door can also hold a multiple-choice quiz question, read from `advent.json`
 (keyed by season month, 24 entries, bilingual like shoutouts; `a` is the index
 of the right option). A question becomes available on its date, and answers are
-remembered per browser only (localStorage) — there is no shared quiz score.
-`advent.json` is optional: a December without an entry just gets the plain
-calendar.
+remembered per browser only (localStorage). The shared quiz standings come
+from the season's `quiz` object in `data.json` — see *Logging an advent quiz
+result*. `advent.json` is optional: a December without an entry just gets the
+plain calendar.
 
 ## Logging a score
 
@@ -79,6 +80,35 @@ When Arne says something like *"June 3 — Arne 4, Harald 3"*:
 When starting a new month, also add a new season object at the end of the
 `seasons` array in `data.json` (`{ "month": "YYYY-MM", "title": "Month YYYY",
 "resume": "", "games": [] }`).
+
+## Logging an advent quiz result
+
+In December Arne also reports how the day's advent-calendar quiz went, e.g.
+*"luke 3: Arne riktig, Harald feil"* — often together with the Wordle score.
+
+0. `git pull` first.
+1. Add the door to the December season's `quiz` object in `data.json`
+   (`true` = right, `false` = wrong; key = door number 1–24):
+
+   ```json
+   "quiz": {
+     "1": { "a": false, "h": false },
+     "3": { "a": true,  "h": false }
+   }
+   ```
+
+   The page shows `quiz Arne N – Harald N` above the calendar and each
+   player's ✓/✗ inside the door (only after the visitor has answered).
+2. In `scores/YYYY-12.md`, append a row to the `## Advent quiz` table at the
+   bottom (`✓`/`✗`; category from that door's `cat` in `advent.json`:
+   Geography, English football, Rock) and refresh the line above the table:
+   `**[name] leads** — Arne A – Harald H after N doors`, or `**All square** — …`
+   when level.
+3. Commit (`Add quiz door 3 — Arne ✓ Harald ✗`) and `git push`. When it comes
+   with a Wordle score, one commit for both is fine.
+
+If only one player's result is reported, ask for the other before logging.
+The quiz is for fun: it never affects wins, spread, the champion or the README.
 
 ## Monthly file format
 

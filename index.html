@@ -193,6 +193,9 @@
   .qres { font-size: .88rem; margin: 14px 0 0; }
   .qres b.ok { color: var(--arne); }
   .qres b.no { color: #e07a7a; }
+  .qboth { font-size: .82rem; font-weight: 700; margin: 10px 0 0; color: var(--dim); }
+  .qa { color: var(--arne); }
+  .qh { color: var(--harald); }
 </style>
 </head>
 <body>
@@ -421,7 +424,11 @@ function adventHTML(season, si, selIdx) {
     doors += `<div class="door open ${cls}${gi === selIdx ? " sel" : ""}" data-si="${si}" data-gi="${gi}" data-door="${d}"
                    title="${esc(g.date)} · ${esc(g.word)}"><span class="n">${d}</span>${esc(g.a)}–${esc(g.h)}${qm}</div>`;
   }
-  const tally = done ? ` · quiz ${right}/${done}` : "";
+  // Shared standings (season.quiz in data.json) win over this browser's own tally
+  const shared = Object.values(season.quiz || {});
+  const tally = shared.length
+    ? ` · quiz <b class="qa">Arne ${shared.filter(r => r.a).length}</b> – <b class="qh">Harald ${shared.filter(r => r.h).length}</b>`
+    : done ? ` · quiz ${right}/${done}` : "";
   return `<div class="advent" data-advent="${si}"><p class="msec">🎄 ${T().advent}${tally}</p><div class="doors">${doors}</div></div>`;
 }
 
@@ -435,6 +442,9 @@ function quizModalHTML(si, d) {
   }).join("");
   const res = ans === null ? "" : `<p class="qres"><b class="${ans === q.a ? "ok" : "no"}">${
     ans === q.a ? "✓ " + T().qRight : "✗ " + T().qWrong}</b> ${esc(tr(q.fact))}</p>`;
+  const r = (season.quiz || {})[d], tick = v => v ? "✓" : "✗";
+  const both = ans !== null && r
+    ? `<p class="qboth"><span class="qa">Arne ${tick(r.a)}</span> · <span class="qh">Harald ${tick(r.h)}</span></p>` : "";
   return `
     <div class="modal quiz" data-modal="1">
       <div class="modal-head">
@@ -445,6 +455,7 @@ function quizModalHTML(si, d) {
       <p class="qq">${esc(tr(q.q))}</p>
       <div class="qopts">${opts}</div>
       ${res}
+      ${both}
     </div>`;
 }
 

@@ -873,6 +873,10 @@
       "month": "2026-12",
       "title": "December 2026",
       "resume": "",
+      "quiz": {
+        "1": { "a": false, "h": false },
+        "2": { "a": false, "h": false }
+      },
       "games": [
         { "date": "Dec 1", "word": "KIKKE", "a": 5, "h": 4,
           "shout": {
