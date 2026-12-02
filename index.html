@@ -442,7 +442,7 @@ function quizModalHTML(si, d) {
   }).join("");
   const res = ans === null ? "" : `<p class="qres"><b class="${ans === q.a ? "ok" : "no"}">${
     ans === q.a ? "✓ " + T().qRight : "✗ " + T().qWrong}</b> ${esc(tr(q.fact))}</p>`;
-  const r = (season.quiz || {})[d], tick = v => v ? "✓" : "✗";
+  const r = (season.quiz || {})[d], tick = v => v === true ? "✓" : v === false ? "✗" : "–";
   const both = ans !== null && r
     ? `<p class="qboth"><span class="qa">Arne ${tick(r.a)}</span> · <span class="qh">Harald ${tick(r.h)}</span></p>` : "";
   return `

@@ -83,12 +83,17 @@ When starting a new month, also add a new season object at the end of the
 
 ## Logging an advent quiz result
 
-In December Arne also reports how the day's advent-calendar quiz went, e.g.
-*"luke 3: Arne riktig, Harald feil"* — often together with the Wordle score.
+In December Arne also reports how the advent-calendar quiz went, e.g.
+*"luke 3: Arne riktig, Harald feil"*. Quiz results normally arrive **separately
+from the Wordle score** and often late and in batches (*"luke 5–8: …"*) — never
+wait for them or ask about them when logging a Wordle score, and log a whole
+batch in one go.
 
 0. `git pull` first.
 1. Add the door to the December season's `quiz` object in `data.json`
-   (`true` = right, `false` = wrong; key = door number 1–24):
+   (`true` = right, `false` = wrong; key = door number 1–24). If only one
+   player's result is known, log just that key (`{ "a": true }`) and fill in
+   the other when it arrives — the page shows `–` for the missing one:
 
    ```json
    "quiz": {
@@ -99,15 +104,16 @@ In December Arne also reports how the day's advent-calendar quiz went, e.g.
 
    The page shows `quiz Arne N – Harald N` above the calendar and each
    player's ✓/✗ inside the door (only after the visitor has answered).
-2. In `scores/YYYY-12.md`, append a row to the `## Advent quiz` table at the
-   bottom (`✓`/`✗`; category from that door's `cat` in `advent.json`:
+2. In `scores/YYYY-12.md`, add or update the door's row in the `## Advent quiz`
+   table at the bottom, kept in door order (`✓`/`✗`, `–` for not yet reported;
+   category from that door's `cat` in `advent.json`:
    Geography, English football, Rock) and refresh the line above the table:
    `**[name] leads** — Arne A – Harald H after N doors`, or `**All square** — …`
-   when level.
-3. Commit (`Add quiz door 3 — Arne ✓ Harald ✗`) and `git push`. When it comes
-   with a Wordle score, one commit for both is fine.
+   when level (N = doors with at least one result logged).
+3. Commit (`Add quiz door 3 — Arne ✓ Harald ✗`, or `Add quiz doors 5–8` for a
+   batch) and `git push`. If it does come with a Wordle score, one commit for
+   both is fine.
 
-If only one player's result is reported, ask for the other before logging.
 The quiz is for fun: it never affects wins, spread, the champion or the README.
 
 ## Monthly file format
