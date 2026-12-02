@@ -159,6 +159,23 @@
   .season-title { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
   .season-title .theme-mark { font-size: 1rem; letter-spacing: normal; }
   .game .daymark { margin-left: 5px; font-size: .78rem; }
+
+  /* ---- advent calendar: December seasons only, one Wordle-style tile per day 1–24 ---- */
+  .advent { margin: 0 0 14px; }
+  .advent .msec { margin-bottom: 7px; }
+  .doors { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+  .door { position: relative; aspect-ratio: 1; border-radius: 8px; display: flex; align-items: center;
+          justify-content: center; font-variant-numeric: tabular-nums; user-select: none; }
+  .door.shut { background: var(--card2); border: 1px dashed var(--line); color: var(--dim);
+               font-weight: 700; font-size: .9rem; }
+  .door.shut.today { border: 1px solid var(--dim); color: var(--txt); }
+  .door.open { cursor: pointer; color: #fff; font-weight: 800; font-size: .88rem; transition: filter .15s; }
+  .door.open:hover { filter: brightness(1.12); }
+  .door.open .n { position: absolute; top: 3px; left: 5px; font-size: .56rem; font-weight: 600; opacity: .85; }
+  .door.d-arne { background: var(--arne); }
+  .door.d-harald { background: var(--harald); }
+  .door.d-tie { background: var(--tie); }
+  .door.sel { outline: 2px solid var(--txt); outline-offset: 1px; }
 </style>
 </head>
 <body>
@@ -193,6 +210,7 @@ const I18N = {
         avgLbl: "Avg", solvedLbl: "Solved", titles: "Titles", bestRun: "Best run",
         curRun: n => n ? `On a run of ${n} straight win${n > 1 ? "s" : ""}` : "No winning run going",
         distTitle: "Guess distribution", bySeason: "By season · W–T–L", failLbl: "X",
+        advent: "Advent calendar",
         greet: { halloween: "Boo! Happy Halloween", christmas: "Merry Christmas",
                  newyear: "Happy New Year", easter: "Happy Easter",
                  may17: "Happy Constitution Day", sthans: "Happy Midsummer" } },
@@ -208,6 +226,7 @@ const I18N = {
         avgLbl: "Snitt", solvedLbl: "Løst", titles: "Titler", bestRun: "Beste rekke",
         curRun: n => n ? `Inne i en rekke på ${n} strake seier${n > 1 ? "e" : ""}` : "Ingen seiersrekke på gang",
         distTitle: "Fordeling av forsøk", bySeason: "Per sesong · S–U–T", failLbl: "X",
+        advent: "Julekalender",
         greet: { halloween: "Bø! God halloween", christmas: "God jul",
                  newyear: "Godt nytt år", easter: "God påske",
                  may17: "Gratulerer med dagen", sthans: "God sankthans" } }
@@ -281,7 +300,7 @@ function themeDate() {
 function themeOf(dt) {
   const y = dt.getFullYear(), m = dt.getMonth() + 1, d = dt.getDate();
   const sp = specialDay(y, m, d);
-  return { key: sp || SEASON_OF_MONTH[m], special: sp, ym: `${y}-${String(m).padStart(2, "0")}` };
+  return { key: sp || SEASON_OF_MONTH[m], special: sp, day: d, ym: `${y}-${String(m).padStart(2, "0")}` };
 }
 
 // Marker kept forever on a game played on a special day
@@ -338,6 +357,31 @@ function shoutHTML(season, gi) {
   return `${back}<b>📣 ${esc(g.date)} · ${esc(g.word)}:</b> ${txt}`;
 }
 
+/* Advent calendar for a December season: doors 1–24. A door opens once that day's game
+   is logged — coloured by the winner, showing the score — and clicking it shows the shoutout. */
+function adventHTML(season, si, selIdx) {
+  if (!/-12$/.test(String(season.month || ""))) return "";
+  const byDay = {};
+  season.games.forEach((g, gi) => {
+    const p = String(g.date).trim().split(/\s+/);
+    if (MONTHS[p[0]] === 12 && +p[1]) byDay[+p[1]] = gi;
+  });
+  let doors = "";
+  for (let d = 1; d <= 24; d++) {
+    const gi = byDay[d];
+    if (gi === undefined) {
+      const today = season.month === THEME.ym && d === THEME.day ? " today" : "";
+      doors += `<div class="door shut${today}">${d}</div>`;
+      continue;
+    }
+    const g = season.games[gi], a = val(g.a), h = val(g.h);
+    const cls = a < h ? "d-arne" : h < a ? "d-harald" : "d-tie";
+    doors += `<div class="door open ${cls}${gi === selIdx ? " sel" : ""}" data-si="${si}" data-gi="${gi}"
+                   title="${esc(g.date)} · ${esc(g.word)}"><span class="n">${d}</span>${esc(g.a)}–${esc(g.h)}</div>`;
+  }
+  return `<div class="advent"><p class="msec">🎄 ${T().advent}</p><div class="doors">${doors}</div></div>`;
+}
+
 function seasonHTML(season, si) {
   const s = statsFor(season.games);
   const crown = crownInfo(season);
@@ -373,6 +417,7 @@ function seasonHTML(season, si) {
       <div class="subline">${tieTxt} · ${T().spread} ${sp} · ${T().avg} ${s.aAvg.toFixed(1)} / ${s.hAvg.toFixed(1)}</div>
       <div class="lead${leadCls}">${esc(lead)}</div>
       ${shoutIdx >= 0 ? `<div class="shout" data-shoutbox="${si}">${shoutHTML(season, shoutIdx)}</div>` : ""}
+      ${adventHTML(season, si, shoutIdx)}
       <div class="games">${rows}</div>
     </section>`;
 }
@@ -382,9 +427,8 @@ function selectShout(si, gi) {
   const box = document.querySelector(`[data-shoutbox="${si}"]`);
   if (!box || !season.games[gi]) return;
   box.innerHTML = shoutHTML(season, gi);
-  document.querySelectorAll(`.game.sel[data-si="${si}"]`).forEach(el => el.classList.remove("sel"));
-  const row = document.querySelector(`.game[data-si="${si}"][data-gi="${gi}"]`);
-  if (row) row.classList.add("sel");
+  document.querySelectorAll(`.sel[data-si="${si}"]`).forEach(el => el.classList.remove("sel"));
+  document.querySelectorAll(`[data-si="${si}"][data-gi="${gi}"]`).forEach(el => el.classList.add("sel"));
 }
 
 /* ---- player career stats (all seasons) ---- */
@@ -521,7 +565,7 @@ document.getElementById("root").addEventListener("click", e => {
   }
   const col = e.target.closest(".score .col");
   if (col) { openPlayer(col.dataset.p); return; }
-  const row = e.target.closest(".game");
+  const row = e.target.closest(".game, .door.open");
   if (row) selectShout(+row.dataset.si, +row.dataset.gi);
 });
 

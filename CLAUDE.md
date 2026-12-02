@@ -28,6 +28,10 @@ plus special days (Halloween, Christmas, New Year, Easter, 17. mai, St. Hans),
 and a permanent marker on any game played on one of those days. Nothing to
 maintain — append `?d=YYYY-MM-DD` to the URL to preview another day's theme.
 
+December seasons also get an advent calendar (doors 1–24) in the season card. A
+door opens automatically once that day's game is in `data.json` — coloured by
+the winner, showing the score, click for the shoutout. Nothing to maintain.
+
 ## Logging a score
 
 When Arne says something like *"June 3 — Arne 4, Harald 3"*:
