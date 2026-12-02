@@ -1,0 +1,469 @@
+{
+ "2026-12": [
+  {
+   "cat": "geo",
+   "q": {
+    "en": "Which country has the longest coastline in the world?",
+    "no": "Hvilket land har verdens lengste kystlinje?"
+   },
+   "opts": [
+    "Norway",
+    "Russia",
+    "Indonesia",
+    "Canada"
+   ],
+   "a": 3,
+   "fact": {
+    "en": "Canada's coastline runs to more than 200,000 km — far ahead of everyone else.",
+    "no": "Canadas kystlinje er på over 200 000 km — langt foran alle andre."
+   }
+  },
+  {
+   "cat": "fotball",
+   "q": {
+    "en": "Which club won the very first Premier League season, 1992–93?",
+    "no": "Hvilken klubb vant den aller første Premier League-sesongen, 1992–93?"
+   },
+   "opts": [
+    "Manchester United",
+    "Blackburn Rovers",
+    "Leeds United",
+    "Arsenal"
+   ],
+   "a": 0,
+   "fact": {
+    "en": "It was United's first league title in 26 years.",
+    "no": "Det var Uniteds første ligatittel på 26 år."
+   }
+  },
+  {
+   "cat": "rock",
+   "q": {
+    "en": "Who was the drummer in Led Zeppelin?",
+    "no": "Hvem var trommeslager i Led Zeppelin?"
+   },
+   "opts": [
+    "Keith Moon",
+    "Ginger Baker",
+    "John Bonham",
+    "Ian Paice"
+   ],
+   "a": 2,
+   "fact": {
+    "en": "When Bonham died in 1980, the band chose to call it a day rather than replace him.",
+    "no": "Da Bonham døde i 1980, valgte bandet å gi seg i stedet for å erstatte ham."
+   }
+  },
+  {
+   "cat": "geo",
+   "q": {
+    "en": "Which is Norway's longest fjord?",
+    "no": "Hva er Norges lengste fjord?"
+   },
+   "opts": [
+    "Hardangerfjorden",
+    "Sognefjorden",
+    "Trondheimsfjorden",
+    "Porsangerfjorden"
+   ],
+   "a": 1,
+   "fact": {
+    "en": "Sognefjorden stretches about 205 km inland and is more than 1,300 m deep.",
+    "no": "Sognefjorden strekker seg rundt 205 km innover i landet og er over 1300 meter dyp."
+   }
+  },
+  {
+   "cat": "fotball",
+   "q": {
+    "en": "Who scored a hat-trick for England in the 1966 World Cup final?",
+    "no": "Hvem scoret hat-trick for England i VM-finalen i 1966?"
+   },
+   "opts": [
+    "Bobby Charlton",
+    "Martin Peters",
+    "Jimmy Greaves",
+    "Geoff Hurst"
+   ],
+   "a": 3,
+   "fact": {
+    "en": "England beat West Germany 4–2 at Wembley. Hurst was the only man with a World Cup final hat-trick until Kylian Mbappé in 2022.",
+    "no": "England slo Vest-Tyskland 4–2 på Wembley. Hurst var alene om hat-trick i en VM-finale helt til Kylian Mbappé i 2022."
+   }
+  },
+  {
+   "cat": "rock",
+   "q": {
+    "en": "Which AC/DC album was the first with Brian Johnson on vocals?",
+    "no": "Hvilket AC/DC-album var det første med Brian Johnson som vokalist?"
+   },
+   "opts": [
+    "Highway to Hell",
+    "Back in Black",
+    "Powerage",
+    "For Those About to Rock"
+   ],
+   "a": 1,
+   "fact": {
+    "en": "Back in Black came out in 1980, months after Bon Scott's death, and became one of the best-selling albums of all time.",
+    "no": "Back in Black kom i 1980, få måneder etter at Bon Scott døde, og ble et av tidenes mest solgte album."
+   }
+  },
+  {
+   "cat": "geo",
+   "q": {
+    "en": "In which country is Mount Kilimanjaro?",
+    "no": "I hvilket land ligger Kilimanjaro?"
+   },
+   "opts": [
+    "Tanzania",
+    "Kenya",
+    "Uganda",
+    "Ethiopia"
+   ],
+   "a": 0,
+   "fact": {
+    "en": "At 5,895 m it is Africa's highest mountain — close to the Kenyan border, but in Tanzania.",
+    "no": "Med sine 5895 meter er det Afrikas høyeste fjell — like ved grensen til Kenya, men i Tanzania."
+   }
+  },
+  {
+   "cat": "fotball",
+   "q": {
+    "en": "Which club plays its home games at St James' Park?",
+    "no": "Hvilken klubb spiller hjemmekampene sine på St James' Park?"
+   },
+   "opts": [
+    "Sunderland",
+    "Middlesbrough",
+    "Newcastle United",
+    "Leeds United"
+   ],
+   "a": 2,
+   "fact": {
+    "en": "Newcastle United have played there since the club was formed in 1892.",
+    "no": "Newcastle United har spilt der siden klubben ble stiftet i 1892."
+   }
+  },
+  {
+   "cat": "rock",
+   "q": {
+    "en": "Which guitarist played a legendary version of “The Star-Spangled Banner” at Woodstock in 1969?",
+    "no": "Hvilken gitarist spilte en legendarisk versjon av «The Star-Spangled Banner» på Woodstock i 1969?"
+   },
+   "opts": [
+    "Carlos Santana",
+    "Pete Townshend",
+    "Alvin Lee",
+    "Jimi Hendrix"
+   ],
+   "a": 3,
+   "fact": {
+    "en": "Hendrix closed the festival on Monday morning, after most of the crowd had already gone home.",
+    "no": "Hendrix avsluttet festivalen mandag morgen, etter at det meste av publikum allerede hadde dratt hjem."
+   }
+  },
+  {
+   "cat": "geo",
+   "q": {
+    "en": "Which is the largest country in Africa by area?",
+    "no": "Hva er Afrikas største land i areal?"
+   },
+   "opts": [
+    "Sudan",
+    "Algeria",
+    "DR Congo",
+    "Libya"
+   ],
+   "a": 1,
+   "fact": {
+    "en": "Algeria took over the top spot in 2011, when South Sudan broke away from Sudan.",
+    "no": "Algerie overtok førsteplassen i 2011, da Sør-Sudan løsrev seg fra Sudan."
+   }
+  },
+  {
+   "cat": "fotball",
+   "q": {
+    "en": "Who managed Leicester City to their fairy-tale Premier League title in 2015–16?",
+    "no": "Hvem var manager da Leicester City vant sitt eventyrlige Premier League-gull i 2015–16?"
+   },
+   "opts": [
+    "Nigel Pearson",
+    "Brendan Rodgers",
+    "Claudio Ranieri",
+    "Craig Shakespeare"
+   ],
+   "a": 2,
+   "fact": {
+    "en": "The bookmakers had Leicester at 5000–1 before the season started.",
+    "no": "Bookmakerne ga 5000 i odds på Leicester før sesongen startet."
+   }
+  },
+  {
+   "cat": "rock",
+   "q": {
+    "en": "On which Deep Purple album do you find “Smoke on the Water”?",
+    "no": "På hvilket Deep Purple-album finner du «Smoke on the Water»?"
+   },
+   "opts": [
+    "Machine Head",
+    "In Rock",
+    "Fireball",
+    "Burn"
+   ],
+   "a": 0,
+   "fact": {
+    "en": "The song tells the true story of the Montreux casino burning down during a Frank Zappa concert in 1971.",
+    "no": "Låten forteller den sanne historien om kasinoet i Montreux som brant ned under en Frank Zappa-konsert i 1971."
+   }
+  },
+  {
+   "cat": "geo",
+   "q": {
+    "en": "Which strait runs through Istanbul and separates Europe from Asia?",
+    "no": "Hvilket strede går gjennom Istanbul og skiller Europa fra Asia?"
+   },
+   "opts": [
+    {
+     "en": "The Dardanelles",
+     "no": "Dardanellene"
+    },
+    {
+     "en": "The Strait of Hormuz",
+     "no": "Hormuzstredet"
+    },
+    {
+     "en": "The Strait of Gibraltar",
+     "no": "Gibraltarstredet"
+    },
+    {
+     "en": "The Bosporus",
+     "no": "Bosporos"
+    }
+   ],
+   "a": 3,
+   "fact": {
+    "en": "The Bosporus links the Black Sea with the Sea of Marmara.",
+    "no": "Bosporos binder Svartehavet sammen med Marmarahavet."
+   }
+  },
+  {
+   "cat": "fotball",
+   "q": {
+    "en": "Who is the Premier League's all-time top scorer?",
+    "no": "Hvem er tidenes toppscorer i Premier League?"
+   },
+   "opts": [
+    "Wayne Rooney",
+    "Alan Shearer",
+    "Harry Kane",
+    "Thierry Henry"
+   ],
+   "a": 1,
+   "fact": {
+    "en": "Shearer scored 260 Premier League goals for Blackburn and Newcastle.",
+    "no": "Shearer scoret 260 Premier League-mål for Blackburn og Newcastle."
+   }
+  },
+  {
+   "cat": "rock",
+   "q": {
+    "en": "Which Rolling Stones album was largely recorded in a villa in the south of France?",
+    "no": "Hvilket Rolling Stones-album ble i stor grad spilt inn i en villa i Sør-Frankrike?"
+   },
+   "opts": [
+    "Sticky Fingers",
+    "Let It Bleed",
+    "Exile on Main St.",
+    "Some Girls"
+   ],
+   "a": 2,
+   "fact": {
+    "en": "The band set up in the basement of Villa Nellcôte, which Keith Richards was renting, and released the album in 1972.",
+    "no": "Bandet rigget seg til i kjelleren på Villa Nellcôte, som Keith Richards leide, og ga ut albumet i 1972."
+   }
+  },
+  {
+   "cat": "geo",
+   "q": {
+    "en": "What is the capital of Kazakhstan?",
+    "no": "Hva er hovedstaden i Kasakhstan?"
+   },
+   "opts": [
+    "Astana",
+    "Almaty",
+    {
+     "en": "Tashkent",
+     "no": "Tasjkent"
+    },
+    {
+     "en": "Bishkek",
+     "no": "Bisjkek"
+    }
+   ],
+   "a": 0,
+   "fact": {
+    "en": "Astana took over from Almaty in 1997 — and went by the name Nur-Sultan from 2019 to 2022.",
+    "no": "Astana overtok etter Almaty i 1997 — og het Nur-Sultan fra 2019 til 2022."
+   }
+  },
+  {
+   "cat": "fotball",
+   "q": {
+    "en": "With which club did Brian Clough win the European Cup two years running?",
+    "no": "Med hvilken klubb vant Brian Clough serievinnercupen to år på rad?"
+   },
+   "opts": [
+    "Derby County",
+    "Leeds United",
+    "Aston Villa",
+    "Nottingham Forest"
+   ],
+   "a": 3,
+   "fact": {
+    "en": "Forest won the league in 1978 and then the European Cup in both 1979 and 1980.",
+    "no": "Forest vant ligaen i 1978 og deretter serievinnercupen både i 1979 og 1980."
+   }
+  },
+  {
+   "cat": "rock",
+   "q": {
+    "en": "Which band released the debut album “Ten” in 1991?",
+    "no": "Hvilket band ga ut debutalbumet «Ten» i 1991?"
+   },
+   "opts": [
+    "Soundgarden",
+    "Pearl Jam",
+    "Alice in Chains",
+    "Stone Temple Pilots"
+   ],
+   "a": 1,
+   "fact": {
+    "en": "Ten gave us “Alive”, “Even Flow” and “Jeremy”.",
+    "no": "Ten ga oss «Alive», «Even Flow» og «Jeremy»."
+   }
+  },
+  {
+   "cat": "geo",
+   "q": {
+    "en": "Which country spans the most time zones, overseas territories included?",
+    "no": "Hvilket land dekker flest tidssoner når oversjøiske områder regnes med?"
+   },
+   "opts": [
+    {
+     "en": "Russia",
+     "no": "Russland"
+    },
+    {
+     "en": "USA",
+     "no": "USA"
+    },
+    {
+     "en": "France",
+     "no": "Frankrike"
+    },
+    {
+     "en": "United Kingdom",
+     "no": "Storbritannia"
+    }
+   ],
+   "a": 2,
+   "fact": {
+    "en": "France covers 12 time zones thanks to its territories around the globe — one more than Russia.",
+    "no": "Frankrike dekker 12 tidssoner takket være områdene sine rundt om på kloden — én mer enn Russland."
+   }
+  },
+  {
+   "cat": "fotball",
+   "q": {
+    "en": "Which club went the entire 2003–04 Premier League season unbeaten?",
+    "no": "Hvilken klubb gikk ubeseiret gjennom hele Premier League-sesongen 2003–04?"
+   },
+   "opts": [
+    "Arsenal",
+    "Chelsea",
+    "Manchester United",
+    "Liverpool"
+   ],
+   "a": 0,
+   "fact": {
+    "en": "Arsène Wenger's “Invincibles” won 26 and drew 12.",
+    "no": "Arsène Wengers «Invincibles» vant 26 og spilte 12 uavgjort."
+   }
+  },
+  {
+   "cat": "rock",
+   "q": {
+    "en": "Which was the last album The Beatles recorded together?",
+    "no": "Hvilket album var det siste The Beatles spilte inn sammen?"
+   },
+   "opts": [
+    "Let It Be",
+    "The White Album",
+    "Sgt. Pepper's Lonely Hearts Club Band",
+    "Abbey Road"
+   ],
+   "a": 3,
+   "fact": {
+    "en": "Let It Be was released last, in 1970, but most of it was recorded before the Abbey Road sessions.",
+    "no": "Let It Be kom ut sist, i 1970, men det meste av det ble spilt inn før Abbey Road."
+   }
+  },
+  {
+   "cat": "geo",
+   "q": {
+    "en": "Which of these capital cities lies furthest north?",
+    "no": "Hvilken av disse hovedstedene ligger lengst nord?"
+   },
+   "opts": [
+    "Oslo",
+    {
+     "en": "Helsinki",
+     "no": "Helsingfors"
+    },
+    "Reykjavik",
+    "Stockholm"
+   ],
+   "a": 2,
+   "fact": {
+    "en": "At 64° north, Reykjavik is the northernmost capital of any sovereign state.",
+    "no": "På 64° nord er Reykjavik verdens nordligste hovedstad i en selvstendig stat."
+   }
+  },
+  {
+   "cat": "fotball",
+   "q": {
+    "en": "Which Norwegian scored Manchester United's stoppage-time winner in the 1999 Champions League final?",
+    "no": "Hvilken nordmann scoret Manchester Uniteds seiersmål på overtid i Champions League-finalen i 1999?"
+   },
+   "opts": [
+    "Tore André Flo",
+    "Ole Gunnar Solskjær",
+    "Ronny Johnsen",
+    "Henning Berg"
+   ],
+   "a": 1,
+   "fact": {
+    "en": "United were 1–0 down to Bayern Munich after 90 minutes in Barcelona — and won 2–1.",
+    "no": "United lå under 0–1 mot Bayern München etter 90 minutter i Barcelona — og vant 2–1."
+   }
+  },
+  {
+   "cat": "rock",
+   "q": {
+    "en": "Which band had the UK Christmas number one in 1973 with “Merry Xmas Everybody”?",
+    "no": "Hvilket band toppet den britiske julelista i 1973 med «Merry Xmas Everybody»?"
+   },
+   "opts": [
+    "Wizzard",
+    "Mud",
+    "Slade",
+    "T. Rex"
+   ],
+   "a": 2,
+   "fact": {
+    "en": "Wizzard's “I Wish It Could Be Christmas Everyday” came out the same year but stalled at number four. Merry Christmas!",
+    "no": "Wizzards «I Wish It Could Be Christmas Everyday» kom samme år, men stoppet på fjerdeplass. God jul!"
+   }
+  }
+ ]
+}

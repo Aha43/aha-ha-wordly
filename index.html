@@ -168,7 +168,10 @@
           justify-content: center; font-variant-numeric: tabular-nums; user-select: none; }
   .door.shut { background: var(--card2); border: 1px dashed var(--line); color: var(--dim);
                font-weight: 700; font-size: .9rem; }
-  .door.shut.today { border: 1px solid var(--dim); color: var(--txt); }
+  .door.shut.today, .door.shut.avail { border: 1px solid var(--dim); color: var(--txt); }
+  .door.avail { cursor: pointer; }
+  .door.avail:hover { background: var(--line); }
+  .door .qm { position: absolute; bottom: 2px; right: 5px; font-size: .62rem; font-weight: 700; opacity: .9; }
   .door.open { cursor: pointer; color: #fff; font-weight: 800; font-size: .88rem; transition: filter .15s; }
   .door.open:hover { filter: brightness(1.12); }
   .door.open .n { position: absolute; top: 3px; left: 5px; font-size: .56rem; font-weight: 600; opacity: .85; }
@@ -176,6 +179,20 @@
   .door.d-harald { background: var(--harald); }
   .door.d-tie { background: var(--tie); }
   .door.sel { outline: 2px solid var(--txt); outline-offset: 1px; }
+
+  .quiz .qgame { color: var(--dim); font-size: .82rem; margin: -6px 0 14px; }
+  .quiz .qq { font-size: 1rem; font-weight: 600; margin: 0 0 12px; }
+  .qopts { display: grid; gap: 7px; }
+  .qopt { background: var(--card2); border: 1px solid var(--line); border-radius: 10px; color: var(--txt);
+          font: inherit; font-size: .92rem; text-align: left; padding: 10px 12px; cursor: pointer; width: 100%; }
+  .qopt:hover:not(:disabled) { border-color: var(--dim); }
+  .qopt:disabled { cursor: default; }
+  .qopt.right { background: rgba(106,170,100,.24); border-color: var(--arne); font-weight: 700; }
+  .qopt.wrong { background: rgba(200,70,70,.22); border-color: #c84646; }
+  .qopt.dim { opacity: .5; }
+  .qres { font-size: .88rem; margin: 14px 0 0; }
+  .qres b.ok { color: var(--arne); }
+  .qres b.no { color: #e07a7a; }
 </style>
 </head>
 <body>
@@ -210,7 +227,8 @@ const I18N = {
         avgLbl: "Avg", solvedLbl: "Solved", titles: "Titles", bestRun: "Best run",
         curRun: n => n ? `On a run of ${n} straight win${n > 1 ? "s" : ""}` : "No winning run going",
         distTitle: "Guess distribution", bySeason: "By season · W–T–L", failLbl: "X",
-        advent: "Advent calendar",
+        advent: "Advent calendar", door: n => `Door ${n}`, qRight: "Correct!", qWrong: "Wrong!",
+        cats: { geo: "\ud83c\udf0d Geography", fotball: "\u26bd English football", rock: "\ud83c\udfb8 Rock \u201960s\u2013\u201990s" },
         greet: { halloween: "Boo! Happy Halloween", christmas: "Merry Christmas",
                  newyear: "Happy New Year", easter: "Happy Easter",
                  may17: "Happy Constitution Day", sthans: "Happy Midsummer" } },
@@ -226,7 +244,8 @@ const I18N = {
         avgLbl: "Snitt", solvedLbl: "Løst", titles: "Titler", bestRun: "Beste rekke",
         curRun: n => n ? `Inne i en rekke på ${n} strake seier${n > 1 ? "e" : ""}` : "Ingen seiersrekke på gang",
         distTitle: "Fordeling av forsøk", bySeason: "Per sesong · S–U–T", failLbl: "X",
-        advent: "Julekalender",
+        advent: "Julekalender", door: n => `Luke ${n}`, qRight: "Riktig!", qWrong: "Feil!",
+        cats: { geo: "\ud83c\udf0d Geografi", fotball: "\u26bd Engelsk fotball", rock: "\ud83c\udfb8 Rock 60\u201390" },
         greet: { halloween: "Bø! God halloween", christmas: "God jul",
                  newyear: "Godt nytt år", easter: "God påske",
                  may17: "Gratulerer med dagen", sthans: "God sankthans" } }
@@ -358,7 +377,21 @@ function shoutHTML(season, gi) {
 }
 
 /* Advent calendar for a December season: doors 1–24. A door opens once that day's game
-   is logged — coloured by the winner, showing the score — and clicking it shows the shoutout. */
+   is logged — coloured by the winner, showing the score — and clicking it shows the shoutout.
+   If advent.json has questions for the season, each door also holds a quiz question, available
+   from its date; answers are remembered per browser in localStorage. */
+let QUIZ = {};
+const quizOf = (season, d) => (QUIZ[season.month] || [])[d - 1] || null;
+const quizKey = (month, d) => `quiz:${month}:${d}`;
+const quizAns = (month, d) => {
+  const v = localStorage.getItem(quizKey(month, d));
+  return v === null ? null : +v;
+};
+const doorUnlocked = (season, d) => {
+  const y = +String(season.month || "").split("-")[0];
+  return !!y && TODAY >= new Date(y, 11, d);
+};
+
 function adventHTML(season, si, selIdx) {
   if (!/-12$/.test(String(season.month || ""))) return "";
   const byDay = {};
@@ -366,20 +399,75 @@ function adventHTML(season, si, selIdx) {
     const p = String(g.date).trim().split(/\s+/);
     if (MONTHS[p[0]] === 12 && +p[1]) byDay[+p[1]] = gi;
   });
-  let doors = "";
+  let doors = "", right = 0, done = 0;
   for (let d = 1; d <= 24; d++) {
     const gi = byDay[d];
+    const q = gi !== undefined || doorUnlocked(season, d) ? quizOf(season, d) : null;
+    let qm = "";
+    if (q) {
+      const ans = quizAns(season.month, d);
+      if (ans !== null) { done++; if (ans === q.a) right++; }
+      qm = `<span class="qm">${ans === null ? "?" : ans === q.a ? "✓" : "✗"}</span>`;
+    }
     if (gi === undefined) {
       const today = season.month === THEME.ym && d === THEME.day ? " today" : "";
-      doors += `<div class="door shut${today}">${d}</div>`;
+      doors += q
+        ? `<div class="door shut avail" data-si="${si}" data-door="${d}">${d}${qm}</div>`
+        : `<div class="door shut${today}">${d}</div>`;
       continue;
     }
     const g = season.games[gi], a = val(g.a), h = val(g.h);
     const cls = a < h ? "d-arne" : h < a ? "d-harald" : "d-tie";
-    doors += `<div class="door open ${cls}${gi === selIdx ? " sel" : ""}" data-si="${si}" data-gi="${gi}"
-                   title="${esc(g.date)} · ${esc(g.word)}"><span class="n">${d}</span>${esc(g.a)}–${esc(g.h)}</div>`;
+    doors += `<div class="door open ${cls}${gi === selIdx ? " sel" : ""}" data-si="${si}" data-gi="${gi}" data-door="${d}"
+                   title="${esc(g.date)} · ${esc(g.word)}"><span class="n">${d}</span>${esc(g.a)}–${esc(g.h)}${qm}</div>`;
   }
-  return `<div class="advent"><p class="msec">🎄 ${T().advent}</p><div class="doors">${doors}</div></div>`;
+  const tally = done ? ` · quiz ${right}/${done}` : "";
+  return `<div class="advent" data-advent="${si}"><p class="msec">🎄 ${T().advent}${tally}</p><div class="doors">${doors}</div></div>`;
+}
+
+function quizModalHTML(si, d) {
+  const season = SEASONS[si], q = quizOf(season, d);
+  const ans = quizAns(season.month, d);
+  const g = season.games.find(x => String(x.date).trim() === `Dec ${d}`);
+  const opts = q.opts.map((o, i) => {
+    const cls = ans === null ? "" : i === q.a ? " right" : i === ans ? " wrong" : " dim";
+    return `<button class="qopt${cls}" data-opt="${i}"${ans === null ? "" : " disabled"}>${esc(tr(o))}</button>`;
+  }).join("");
+  const res = ans === null ? "" : `<p class="qres"><b class="${ans === q.a ? "ok" : "no"}">${
+    ans === q.a ? "✓ " + T().qRight : "✗ " + T().qWrong}</b> ${esc(tr(q.fact))}</p>`;
+  return `
+    <div class="modal quiz" data-modal="1">
+      <div class="modal-head">
+        <span><h2>🎄 ${T().door(d)}</h2><span class="sub">${T().cats[q.cat] || ""}</span></span>
+        <span class="x" data-close="1">✕</span>
+      </div>
+      ${g ? `<p class="qgame">${esc(g.date)} · ${esc(g.word)} · Arne ${esc(g.a)} – Harald ${esc(g.h)}</p>` : ""}
+      <p class="qq">${esc(tr(q.q))}</p>
+      <div class="qopts">${opts}</div>
+      ${res}
+    </div>`;
+}
+
+let OPEN_QUIZ = null;
+
+function openQuiz(si, d) {
+  const season = SEASONS[si];
+  if (!season || !quizOf(season, d)) return;
+  OPEN_PLAYER = null;
+  OPEN_QUIZ = { si, d };
+  const bg = document.getElementById("modal");
+  bg.innerHTML = quizModalHTML(si, d);
+  bg.style.display = "flex";
+}
+
+function answerQuiz(i) {
+  const { si, d } = OPEN_QUIZ, season = SEASONS[si];
+  if (quizAns(season.month, d) !== null) return;
+  localStorage.setItem(quizKey(season.month, d), i);
+  openQuiz(si, d);
+  const el = document.querySelector(`[data-advent="${si}"]`);
+  const sel = document.querySelector(`.game.sel[data-si="${si}"]`);
+  if (el) el.outerHTML = adventHTML(season, si, sel ? +sel.dataset.gi : -1);
 }
 
 function seasonHTML(season, si) {
@@ -512,6 +600,7 @@ function playerModalHTML(p) {
 let OPEN_PLAYER = null;
 
 function openPlayer(p) {
+  OPEN_QUIZ = null;
   OPEN_PLAYER = p;
   const bg = document.getElementById("modal");
   bg.innerHTML = playerModalHTML(p);
@@ -520,19 +609,23 @@ function openPlayer(p) {
 
 function closePlayer() {
   OPEN_PLAYER = null;
+  OPEN_QUIZ = null;
   const bg = document.getElementById("modal");
   bg.style.display = "none";
   bg.innerHTML = "";
 }
 
 document.getElementById("modal").addEventListener("click", e => {
+  const opt = e.target.closest("[data-opt]");
+  if (opt && OPEN_QUIZ) { answerQuiz(+opt.dataset.opt); return; }
   if (e.target.closest("[data-close]") || !e.target.closest("[data-modal]")) closePlayer();
 });
-document.addEventListener("keydown", e => { if (e.key === "Escape" && OPEN_PLAYER) closePlayer(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && (OPEN_PLAYER || OPEN_QUIZ)) closePlayer(); });
 
 let SEASONS = [];
 
-const THEME = themeOf(themeDate());
+const TODAY = themeDate();
+const THEME = themeOf(TODAY);
 
 function render() {
   document.documentElement.dataset.theme = THEME.key;
@@ -546,6 +639,7 @@ function render() {
   document.getElementById("root").innerHTML =
     order.map(i => seasonHTML(SEASONS[i], i)).join("");
   if (OPEN_PLAYER) openPlayer(OPEN_PLAYER);
+  else if (OPEN_QUIZ) openQuiz(OPEN_QUIZ.si, OPEN_QUIZ.d);
 }
 
 document.getElementById("langsw").addEventListener("click", e => {
@@ -567,11 +661,18 @@ document.getElementById("root").addEventListener("click", e => {
   if (col) { openPlayer(col.dataset.p); return; }
   const row = e.target.closest(".game, .door.open");
   if (row) selectShout(+row.dataset.si, +row.dataset.gi);
+  const door = e.target.closest(".door[data-door]");
+  if (door) openQuiz(+door.dataset.si, +door.dataset.door);
 });
 
-fetch("data.json?v=" + Date.now(), { cache: "no-store" })
-  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(data => {
+Promise.all([
+  fetch("data.json?v=" + Date.now(), { cache: "no-store" })
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }),
+  fetch("advent.json?v=" + Date.now(), { cache: "no-store" })      // optional: quiz questions
+    .then(r => r.ok ? r.json() : {}).catch(() => ({}))
+])
+  .then(([data, quiz]) => {
+    QUIZ = quiz || {};
     if (data.play_url) document.getElementById("playlink").href = data.play_url;
     SEASONS = data.seasons;
     render();

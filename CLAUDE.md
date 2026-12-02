@@ -15,6 +15,7 @@ Arne and Harald play the public daily Wordle game. After each game they text eac
 README.md              ← TOC, one row per season, latest first
 data.json              ← source data for the web page (one entry per game)
 index.html             ← GitHub Pages scoreboard (renders data.json, no build step)
+advent.json            ← quiz questions for the December advent calendar
 scores/
   YYYY-MM.md           ← one file per season
 ```
@@ -31,6 +32,13 @@ maintain — append `?d=YYYY-MM-DD` to the URL to preview another day's theme.
 December seasons also get an advent calendar (doors 1–24) in the season card. A
 door opens automatically once that day's game is in `data.json` — coloured by
 the winner, showing the score, click for the shoutout. Nothing to maintain.
+
+Each door can also hold a multiple-choice quiz question, read from `advent.json`
+(keyed by season month, 24 entries, bilingual like shoutouts; `a` is the index
+of the right option). A question becomes available on its date, and answers are
+remembered per browser only (localStorage) — there is no shared quiz score.
+`advent.json` is optional: a December without an entry just gets the plain
+calendar.
 
 ## Logging a score
 
