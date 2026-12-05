@@ -184,14 +184,17 @@
 
   /* collapsible quiz results table, right under the calendar */
   .qtable { margin-top: 10px; }
-  .qtable summary { cursor: pointer; color: var(--dim); font-size: .82rem; font-weight: 600; user-select: none; }
-  .qtable summary:hover, .qtable[open] summary { color: var(--txt); }
+  .qtable summary { cursor: pointer; color: var(--txt); font-size: .88rem; font-weight: 700; user-select: none;
+                    background: var(--card2); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+  .qtable summary:hover { border-color: var(--dim); }
   .qtable table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: .86rem;
                   font-variant-numeric: tabular-nums; }
   .qtable th, .qtable td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: center; }
   .qtable th { color: var(--dim); font-size: .74rem; font-weight: 600; }
   .qtable th:nth-child(2), .qtable td:nth-child(2) { text-align: left; }
   .qtable tr:last-child td { border-bottom: 0; }
+  .qtable th.qa { color: var(--arne); }
+  .qtable th.qh { color: var(--harald); }
   .qtable td.ok { font-weight: 800; }
   .qtable td.no { color: var(--dim); }
 
@@ -246,7 +249,7 @@ const I18N = {
         curRun: n => n ? `On a run of ${n} straight win${n > 1 ? "s" : ""}` : "No winning run going",
         distTitle: "Guess distribution", bySeason: "By season · W–T–L", failLbl: "X",
         advent: "Christmas & New Year calendar", door: n => `Door ${n}`, qRight: "Correct!", qWrong: "Wrong!",
-        quizTable: "Quiz results, door by door", doorLbl: "Door", catLbl: "Category",
+        quizTable: "\ud83d\udccb Quiz results, door by door", doorLbl: "Door", catLbl: "Category",
         cats: { geo: "\ud83c\udf0d Geography", fotball: "\u26bd English football", rock: "\ud83c\udfb8 Rock \u201960s\u2013\u201990s" },
         greet: { halloween: "Boo! Happy Halloween", christmas: "Merry Christmas",
                  newyear: "Happy New Year", easter: "Happy Easter",
@@ -264,7 +267,7 @@ const I18N = {
         curRun: n => n ? `Inne i en rekke på ${n} strake seier${n > 1 ? "e" : ""}` : "Ingen seiersrekke på gang",
         distTitle: "Fordeling av forsøk", bySeason: "Per sesong · S–U–T", failLbl: "X",
         advent: "Jule- og nyttårskalender", door: n => `Luke ${n}`, qRight: "Riktig!", qWrong: "Feil!",
-        quizTable: "Quizresultater, luke for luke", doorLbl: "Luke", catLbl: "Kategori",
+        quizTable: "\ud83d\udccb Quizresultater, luke for luke", doorLbl: "Luke", catLbl: "Kategori",
         cats: { geo: "\ud83c\udf0d Geografi", fotball: "\u26bd Engelsk fotball", rock: "\ud83c\udfb8 Rock 60\u201390" },
         greet: { halloween: "Bø! God halloween", christmas: "God jul",
                  newyear: "Godt nytt år", easter: "God påske",
@@ -402,6 +405,7 @@ function shoutHTML(season, gi) {
    from its date; answers are remembered per browser in localStorage.
    Under the doors sits a collapsible table of the shared quiz results (season.quiz in data.json). */
 let QUIZ = {};
+const QT_PREVIEW = /[?&]quiz=open/.test(location.search);   // ?quiz=open starts with the table expanded
 const OPEN_QTABLES = new Set();   // seasons whose results table is expanded — survives re-renders
 const quizOf = (season, d) => (QUIZ[season.month] || [])[d - 1] || null;
 const quizKey = (month, d) => `quiz:${month}:${d}`;
@@ -455,7 +459,7 @@ function adventHTML(season, si, selIdx) {
       return `<tr><td>${d}</td><td>${(q && T().cats[q.cat]) || ""}</td>${tick(r.a)}${tick(r.h)}</tr>`;
     }).join("");
   const table = qrows ? `
-    <details class="qtable" data-qtable="${si}"${OPEN_QTABLES.has(si) ? " open" : ""}>
+    <details class="qtable" data-qtable="${si}"${OPEN_QTABLES.has(si) || QT_PREVIEW ? " open" : ""}>
       <summary>${T().quizTable}</summary>
       <table>
         <tr><th>${T().doorLbl}</th><th>${T().catLbl}</th><th class="qa">Arne</th><th class="qh">Harald</th></tr>
