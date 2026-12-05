@@ -103,8 +103,9 @@ batch in one go.
    }
    ```
 
-   The page shows `quiz Arne N – Harald N` above the calendar and each
-   player's ✓/✗ inside the door (only after the visitor has answered).
+   The page shows `quiz Arne N – Harald N` above the calendar, a collapsible
+   door-by-door results table right under it, and each player's ✓/✗ inside
+   the door's question (only after the visitor has answered).
 2. In `scores/YYYY-12.md`, add or update the door's row in the `## Advent quiz`
    table at the bottom, kept in door order (`✓`/`✗`, `–` for not yet reported;
    category from that door's `cat` in `advent.json`:
