@@ -875,7 +875,10 @@
       "resume": "",
       "quiz": {
         "1": { "a": false, "h": false },
-        "2": { "a": false, "h": false }
+        "2": { "a": false, "h": false },
+        "3": { "a": false, "h": true },
+        "4": { "a": true,  "h": true },
+        "5": { "a": false, "h": true }
       },
       "games": [
         { "date": "Dec 1", "word": "KIKKE", "a": 5, "h": 4,
