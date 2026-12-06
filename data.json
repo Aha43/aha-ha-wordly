@@ -905,6 +905,11 @@
           "shout": {
             "en": "Arne strikes treasure — SKATT dug up in 3 while Harald pays the tax with a 4, and the deadlock breaks: Arne leads December for the first time, 2–1. 💰",
             "no": "Arne finner skatten — SKATT gravd frem på 3, mens Harald må betale skatten med en 4-er. Dermed ryker dødpunktet: Arne leder desember for første gang, 2–1. 💰"
+          } },
+        { "date": "Dec 6", "word": "LUFTE", "a": 4, "h": 5,
+          "shout": {
+            "en": "Arne gives his lead some fresh air — LUFTE in 4 to Harald's 5 makes it back-to-back wins and a 3–1 gap in December. 🌬️",
+            "no": "Arne får luftet ledelsen — LUFTE på 4 mot Haralds 5 gir to strake seire og 3–1 i desember. 🌬️"
           } }
       ]
     }
