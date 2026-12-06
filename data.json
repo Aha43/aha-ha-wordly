@@ -911,6 +911,11 @@
           "shout": {
             "en": "Arne gives his lead some fresh air — LUFTE in 4 to Harald's 5 makes it back-to-back wins and a 3–1 gap in December. 🌬️",
             "no": "Arne får luftet ledelsen — LUFTE på 4 mot Haralds 5 gir to strake seire og 3–1 i desember. 🌬️"
+          } },
+        { "date": "Dec 7", "word": "ESKEN", "a": 4, "h": 4,
+          "shout": {
+            "en": "Both unwrap ESKEN in 4 and find the same thing inside — December's third tie, with Arne's 3–1 lead still neatly boxed up. 📦",
+            "no": "Begge åpner ESKEN på 4 og finner akkurat det samme oppi — desembers tredje uavgjort, og Arnes 3–1-ledelse ligger fortsatt trygt i esken. 📦"
           } }
       ]
     }
