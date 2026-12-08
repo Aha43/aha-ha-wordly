@@ -880,7 +880,8 @@
         "4": { "a": true,  "h": true },
         "5": { "a": false, "h": true },
         "6": { "a": true,  "h": true },
-        "7": { "a": false, "h": false }
+        "7": { "a": false, "h": false },
+        "8": { "a": true,  "h": true }
       },
       "games": [
         { "date": "Dec 1", "word": "KIKKE", "a": 5, "h": 4,
@@ -917,6 +918,11 @@
           "shout": {
             "en": "Both unwrap ESKEN in 4 and find the same thing inside — December's third tie, with Arne's 3–1 lead still neatly boxed up. 📦",
             "no": "Begge åpner ESKEN på 4 og finner akkurat det samme oppi — desembers tredje uavgjort, og Arnes 3–1-ledelse ligger fortsatt trygt i esken. 📦"
+          } },
+        { "date": "Dec 8", "word": "SKAPE", "a": 3, "h": 3,
+          "shout": {
+            "en": "Five days after SKAPT comes SKAPE, and neither can create a gap — a sharp 3 apiece makes it two ties in a row, with Arne still 3–1 up. 🎨",
+            "no": "Fem dager etter SKAPT kommer SKAPE, men ingen klarer å skape noen luke — 3 forsøk hver gir andre uavgjort på rad, og Arne leder fortsatt 3–1. 🎨"
           } }
       ]
     }
