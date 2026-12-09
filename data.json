@@ -881,7 +881,8 @@
         "5": { "a": false, "h": true },
         "6": { "a": true,  "h": true },
         "7": { "a": false, "h": false },
-        "8": { "a": true,  "h": true }
+        "8": { "a": true,  "h": true },
+        "9": { "a": true,  "h": true }
       },
       "games": [
         { "date": "Dec 1", "word": "KIKKE", "a": 5, "h": 4,
@@ -923,6 +924,11 @@
           "shout": {
             "en": "Five days after SKAPT comes SKAPE, and neither can create a gap — a sharp 3 apiece makes it two ties in a row, with Arne still 3–1 up. 🎨",
             "no": "Fem dager etter SKAPT kommer SKAPE, men ingen klarer å skape noen luke — 3 forsøk hver gir andre uavgjort på rad, og Arne leder fortsatt 3–1. 🎨"
+          } },
+        { "date": "Dec 9", "word": "KNEKK", "a": 4, "h": 4,
+          "shout": {
+            "en": "Nobody cracks — KNEKK in 4 apiece makes it three ties on the trot and five for the month, so Arne's 3–1 lead stays unbroken. 🍬",
+            "no": "Ingen får knekken — KNEKK på 4 hver gir tredje uavgjort på rad og den femte denne måneden, så Arnes 3–1-ledelse står uten en sprekk. 🍬"
           } }
       ]
     }
