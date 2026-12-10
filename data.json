@@ -883,7 +883,8 @@
         "7": { "a": false, "h": false },
         "8": { "a": true,  "h": true },
         "9": { "a": true,  "h": true },
-        "10": { "a": false, "h": false }
+        "10": { "a": false, "h": false },
+        "11": { "a": true,  "h": true }
       },
       "games": [
         { "date": "Dec 1", "word": "KIKKE", "a": 5, "h": 4,
@@ -935,6 +936,11 @@
           "shout": {
             "en": "The win was well GJEMT after three straight ties, but Arne finds it first — 4 to Harald's 5 stretches the December lead to 4–1. 🔦",
             "no": "Seieren lå godt GJEMT etter tre uavgjorte på rad, men Arne finner den først — 4 mot Haralds 5 øker desemberledelsen til 4–1. 🔦"
+          } },
+        { "date": "Dec 11", "word": "OLJET", "a": 5, "h": "X",
+          "shout": {
+            "en": "Greased lightning! Arne slides OLJET home in 5 while Harald skids off the road with December's first failed solve — 5–1 and the spread jumps to +5. ⚡",
+            "no": "Det går som et OLJET lyn! Arne smetter den inn på 5, mens Harald sklir av veien med desembers første bom — 5–1, og differansen hopper til +5. ⚡"
           } }
       ]
     }
