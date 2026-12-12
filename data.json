@@ -941,6 +941,11 @@
           "shout": {
             "en": "Greased lightning! Arne slides OLJET home in 5 while Harald skids off the road with December's first failed solve — 5–1 and the spread jumps to +5. ⚡",
             "no": "Det går som et OLJET lyn! Arne smetter den inn på 5, mens Harald sklir av veien med desembers første bom — 5–1, og differansen hopper til +5. ⚡"
+          } },
+        { "date": "Dec 12", "word": "FRITT", "a": 3, "h": 4,
+          "shout": {
+            "en": "Free rein for Arne — FRITT in 3 to Harald's 4 makes it three wins on the trot, 6–1 and a +6 spread, with Harald in free fall. 🪂",
+            "no": "Fritt fram for Arne — FRITT på 3 mot Haralds 4 gir tredje strake seier, 6–1 og +6 i differanse, mens Harald er i fritt fall. 🪂"
           } }
       ]
     }
