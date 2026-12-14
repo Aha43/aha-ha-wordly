@@ -952,6 +952,11 @@
           "shout": {
             "en": "Skål! Both drain DRIKK in 3 — a round on the house that ends Arne's three-game streak but keeps his 6–1 lead topped up, with the month's sixth tie. 🍻",
             "no": "Skål! Begge tømmer DRIKK på 3 — en runde på huset som stopper Arnes seiersrekke på tre, men 6–1-ledelsen er fortsatt full til randen etter månedens sjette uavgjort. 🍻"
+          } },
+        { "date": "Dec 14", "word": "HVITT", "a": 3, "h": 3,
+          "shout": {
+            "en": "Snow joke — both white-wash HVITT in 3 for a second straight draw and the month's seventh, leaving Arne's 6–1 lead spotless. ❄️",
+            "no": "Hvitt flagg fra begge — HVITT på 3 hver gir andre uavgjort på rad og månedens sjuende, og Arnes 6–1-ledelse er fortsatt skinnende ren. ❄️"
           } }
       ]
     }
