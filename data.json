@@ -888,7 +888,8 @@
         "12": { "a": false, "h": true },
         "13": { "a": false, "h": true },
         "14": { "a": true,  "h": true },
-        "15": { "a": true,  "h": true }
+        "15": { "a": true,  "h": true },
+        "16": { "a": false, "h": true }
       },
       "games": [
         { "date": "Dec 1", "word": "KIKKE", "a": 5, "h": 4,
@@ -965,6 +966,11 @@
           "shout": {
             "en": "The word says it all — TAPTE means “lost”, and Harald did just that, needing 6 to Arne's 3 in December's biggest win yet: 7–1 and the spread leaps to +9. 🏆",
             "no": "Ordet sier alt — Harald TAPTE, med 6 forsøk mot Arnes 3 i desembers hittil største seier. Dermed står det 7–1, og differansen spretter opp til +9. 🏆"
+          } },
+        { "date": "Dec 16", "word": "RYSTE", "a": 5, "h": 6,
+          "shout": {
+            "en": "Shaky stuff, but Arne holds his nerve — RYSTE (“shake”) falls in 5 while Harald rattles through all 6, and the December lead grows to 8–1. 🫨",
+            "no": "Litt skjelven, men Arne lar seg ikke RYSTE — han klarer seg på 5, mens Harald må riste løs alle 6 forsøkene, og desemberledelsen vokser til 8–1. 🫨"
           } }
       ]
     }
