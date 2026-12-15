@@ -887,7 +887,8 @@
         "11": { "a": true,  "h": true },
         "12": { "a": false, "h": true },
         "13": { "a": false, "h": true },
-        "14": { "a": true,  "h": true }
+        "14": { "a": true,  "h": true },
+        "15": { "a": true,  "h": true }
       },
       "games": [
         { "date": "Dec 1", "word": "KIKKE", "a": 5, "h": 4,
@@ -959,6 +960,11 @@
           "shout": {
             "en": "Snow joke — both white-wash HVITT in 3 for a second straight draw and the month's seventh, leaving Arne's 6–1 lead spotless. ❄️",
             "no": "Hvitt flagg fra begge — HVITT på 3 hver gir andre uavgjort på rad og månedens sjuende, og Arnes 6–1-ledelse er fortsatt skinnende ren. ❄️"
+          } },
+        { "date": "Dec 15", "word": "TAPTE", "a": 3, "h": 6,
+          "shout": {
+            "en": "The word says it all — TAPTE means “lost”, and Harald did just that, needing 6 to Arne's 3 in December's biggest win yet: 7–1 and the spread leaps to +9. 🏆",
+            "no": "Ordet sier alt — Harald TAPTE, med 6 forsøk mot Arnes 3 i desembers hittil største seier. Dermed står det 7–1, og differansen spretter opp til +9. 🏆"
           } }
       ]
     }
