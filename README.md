@@ -7,15 +7,15 @@ X (failed) counts as 7. Spread = Harald − Arne attempts; positive means Arne u
 
 ## Latest
 
-**Dec 17 · HOPER** — Arne 5, Harald 6 → Arne wins
+**Dec 18 · ROPTE** — Arne 5, Harald 5 → Tie
 
-**December 2026:** Arne 9 – Harald 1 (7 ties) · Spread +11 · Arne ahead on wins
+**December 2026:** Arne 9 – Harald 1 (8 ties) · Spread +11 · Arne ahead on wins
 
 ## Seasons
 
 | Season | Arne wins | Harald wins | Ties | Season spread | Champion |
 |--------|:---------:|:-----------:|:----:|:-------------:|----------|
-| [December 2026](scores/2026-12.md) | 9 | 1 | 7 | +11 (Arne) | ongoing |
+| [December 2026](scores/2026-12.md) | 9 | 1 | 8 | +11 (Arne) | ongoing |
 | [November 2026](scores/2026-11.md) | 11 | 7 | 12 | +9 (Arne) | Arne |
 | [October 2026](scores/2026-10.md) | 5 | 11 | 15 | −9 (Harald) | Harald |
 | [September 2026](scores/2026-09.md) | 8 | 16 | 6 | −10 (Harald) | Harald |
