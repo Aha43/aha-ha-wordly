@@ -891,7 +891,8 @@
         "15": { "a": true,  "h": true },
         "16": { "a": false, "h": true },
         "17": { "a": false, "h": true },
-        "18": { "a": true,  "h": true }
+        "18": { "a": true,  "h": true },
+        "19": { "a": false, "h": false }
       },
       "games": [
         { "date": "Dec 1", "word": "KIKKE", "a": 5, "h": 4,
@@ -983,6 +984,11 @@
           "shout": {
             "en": "Both shouted it out at the same time — ROPTE in 5 apiece is December's eighth tie, halting Arne's three-game run but leaving his 9–1 lead loud and clear. 📢",
             "no": "Begge ROPTE ut svaret i kor — 5 forsøk hver gir desembers åttende uavgjort, stopper Arnes seiersrekke på tre, men 9–1-ledelsen står like høyt og tydelig. 📢"
+          } },
+        { "date": "Dec 19", "word": "KLARE", "a": 2, "h": 3,
+          "shout": {
+            "en": "Crystal clear — Arne sees KLARE in just 2, December's first two-guesser, and Harald's sharp 3 isn't enough: 10–1 and the spread climbs to +12. 🔍",
+            "no": "Klar tale — Arne klarte KLARE på bare 2, desembers første toer, og Haralds solide 3 holder ikke: 10–1 og differansen klatrer til +12. 🔍"
           } }
       ]
     }
