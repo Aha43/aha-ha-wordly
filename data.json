@@ -893,7 +893,8 @@
         "17": { "a": false, "h": true },
         "18": { "a": true,  "h": true },
         "19": { "a": false, "h": false },
-        "20": { "a": true,  "h": true }
+        "20": { "a": true,  "h": true },
+        "21": { "a": false, "h": false }
       },
       "games": [
         { "date": "Dec 1", "word": "KIKKE", "a": 5, "h": 4,
@@ -995,6 +996,11 @@
           "shout": {
             "en": "A win of sorts, at last — Harald lands SLAGS in 4 to Arne's 5 for his first December victory since the 1st, trimming the gap to 10–2 and the spread to +11. 🥊",
             "no": "Endelig en seier av noe SLAGS — Harald tar ordet på 4 mot Arnes 5 og vinner for første gang siden 1. desember. Nå står det 10–2, og differansen krymper til +11. 🥊"
+          } },
+        { "date": "Dec 21", "word": "HENNE", "a": 4, "h": 5,
+          "shout": {
+            "en": "Arne has her number — HENNE (“her”) in 4 to Harald's 5 snaps straight back after yesterday's setback: 11–2, spread +12, and one more win seals December. 🎯",
+            "no": "Arne fikk taket på HENNE — 4 forsøk mot Haralds 5 er svaret på gårsdagens tap: 11–2, +12 i differanse, og én seier til avgjør desember. 🎯"
           } }
       ]
     }
