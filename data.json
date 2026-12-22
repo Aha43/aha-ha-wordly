@@ -894,7 +894,8 @@
         "18": { "a": true,  "h": true },
         "19": { "a": false, "h": false },
         "20": { "a": true,  "h": true },
-        "21": { "a": false, "h": false }
+        "21": { "a": false, "h": false },
+        "22": { "a": true,  "h": true }
       },
       "games": [
         { "date": "Dec 1", "word": "KIKKE", "a": 5, "h": 4,
@@ -1001,6 +1002,11 @@
           "shout": {
             "en": "Arne has her number — HENNE (“her”) in 4 to Harald's 5 snaps straight back after yesterday's setback: 11–2, spread +12, and one more win seals December. 🎯",
             "no": "Arne fikk taket på HENNE — 4 forsøk mot Haralds 5 er svaret på gårsdagens tap: 11–2, +12 i differanse, og én seier til avgjør desember. 🎯"
+          } },
+        { "date": "Dec 22", "word": "SPIST", "a": 3, "h": 4,
+          "shout": {
+            "en": "Game over, and the cake is SPIST — Arne polishes it off in 3 to Harald's 4 and, at 12–2 with nine days left, December is clinched! 👑🍰",
+            "no": "Kaka er SPIST — Arne gomler i seg ordet på 3 mot Haralds 4. Med 12–2 og ni dager igjen er desember avgjort! 👑🍰"
           } }
       ]
     }
