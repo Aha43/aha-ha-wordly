@@ -895,7 +895,8 @@
         "19": { "a": false, "h": false },
         "20": { "a": true,  "h": true },
         "21": { "a": false, "h": false },
-        "22": { "a": true,  "h": true }
+        "22": { "a": true,  "h": true },
+        "23": { "a": true,  "h": true }
       },
       "games": [
         { "date": "Dec 1", "word": "KIKKE", "a": 5, "h": 4,
@@ -1007,6 +1008,11 @@
           "shout": {
             "en": "Game over, and the cake is SPIST — Arne polishes it off in 3 to Harald's 4 and, at 12–2 with nine days left, December is clinched! 👑🍰",
             "no": "Kaka er SPIST — Arne gomler i seg ordet på 3 mot Haralds 4. Med 12–2 og ni dager igjen er desember avgjort! 👑🍰"
+          } },
+        { "date": "Dec 23", "word": "SPØKE", "a": 3, "h": 4,
+          "shout": {
+            "en": "No joke — the champ keeps haunting Harald, SPØKE in 3 to his 4 for a third straight win and a 13–2 lead on the eve of Christmas Eve. 👻🎄",
+            "no": "Dette er ingen spøk — mesteren fortsetter å SPØKE for Harald, med 3 forsøk mot hans 4. Tredje strake seier gir 13–2 på lille julaften. 👻🎄"
           } }
       ]
     }
