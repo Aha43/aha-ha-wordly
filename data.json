@@ -899,7 +899,8 @@
         "23": { "a": true,  "h": true },
         "24": { "a": true,  "h": true },
         "25": { "a": false, "h": false },
-        "26": { "a": true,  "h": false }
+        "26": { "a": true,  "h": false },
+        "27": { "a": false, "h": true }
       },
       "games": [
         { "date": "Dec 1", "word": "KIKKE", "a": 5, "h": 4,
@@ -1031,6 +1032,11 @@
           "shout": {
             "en": "Body double! Both nail KROPP in 3 for December's ninth tie — Arne shakes off yesterday's stumble and the champ's 14–3 lead stays in fine shape. 💪",
             "no": "Dødt løp, KROPP mot kropp! Begge knekker ordet på 3 og gir desembers niende uavgjort — Arne rister av seg gårsdagens bom, og mesterens 14–3-ledelse er i god form. 💪"
+          } },
+        { "date": "Dec 27", "word": "BUKKE", "a": 3, "h": 3,
+          "shout": {
+            "en": "Take a bow, both of you — BUKKE in 3 apiece makes it back-to-back draws and a round ten ties for December, with the champ's 14–3 lead unmoved. 🙇",
+            "no": "Bukk og neig, begge to — BUKKE på 3 hver gir to uavgjorte på rad og runde ti for desember, mens mesterens 14–3-ledelse står urokkelig. 🙇"
           } }
       ]
     }
