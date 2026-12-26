@@ -898,7 +898,8 @@
         "22": { "a": true,  "h": true },
         "23": { "a": true,  "h": true },
         "24": { "a": true,  "h": true },
-        "25": { "a": false, "h": false }
+        "25": { "a": false, "h": false },
+        "26": { "a": true,  "h": false }
       },
       "games": [
         { "date": "Dec 1", "word": "KIKKE", "a": 5, "h": 4,
@@ -1025,6 +1026,11 @@
           "shout": {
             "en": "Arne throws in the towel on Christmas Day — KASTE beats the champ with his first failed solve of December, while Harald lands it in 4 for the biggest win of his month. 14–3, spread +13. 🎁",
             "no": "Arne måtte KASTE inn håndkleet første juledag — mesteren bommer for første gang i desember, mens Harald treffer på 4 og tar sin største seier denne måneden. 14–3 og +13 i differanse. 🎁"
+          } },
+        { "date": "Dec 26", "word": "KROPP", "a": 3, "h": 3,
+          "shout": {
+            "en": "Body double! Both nail KROPP in 3 for December's ninth tie — Arne shakes off yesterday's stumble and the champ's 14–3 lead stays in fine shape. 💪",
+            "no": "Dødt løp, KROPP mot kropp! Begge knekker ordet på 3 og gir desembers niende uavgjort — Arne rister av seg gårsdagens bom, og mesterens 14–3-ledelse er i god form. 💪"
           } }
       ]
     }
