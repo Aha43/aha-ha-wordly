@@ -901,7 +901,8 @@
         "25": { "a": false, "h": false },
         "26": { "a": true,  "h": false },
         "27": { "a": false, "h": true },
-        "28": { "a": true,  "h": false }
+        "28": { "a": true,  "h": false },
+        "29": { "a": true,  "h": true }
       },
       "games": [
         { "date": "Dec 1", "word": "KIKKE", "a": 5, "h": 4,
@@ -1043,6 +1044,11 @@
           "shout": {
             "en": "Arne builds the bridge first — BROER in 4 to Harald's 5 ends a two-tie lull and stretches the champ's December haul to 15–3, spread +14. 🌉",
             "no": "Arne bygger BROER raskest — 4 forsøk mot Haralds 5 avslutter to uavgjorte på rad og øker mesterens desemberfangst til 15–3, med +14 i differanse. 🌉"
+          } },
+        { "date": "Dec 29", "word": "OVALT", "a": 6, "h": 4,
+          "shout": {
+            "en": "Harald runs rings round the champ — OVALT in 4 while Arne goes all the way round to 6, a fourth December win for the challenger: 15–4, spread +12. ⭕",
+            "no": "Harald runder mesteren — OVALT på 4, mens Arne må helt rundt til 6 forsøk. Fjerde desemberseier til utfordreren: 15–4 og +12 i differanse. ⭕"
           } }
       ]
     }
