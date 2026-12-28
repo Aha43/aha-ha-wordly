@@ -900,7 +900,8 @@
         "24": { "a": true,  "h": true },
         "25": { "a": false, "h": false },
         "26": { "a": true,  "h": false },
-        "27": { "a": false, "h": true }
+        "27": { "a": false, "h": true },
+        "28": { "a": true,  "h": false }
       },
       "games": [
         { "date": "Dec 1", "word": "KIKKE", "a": 5, "h": 4,
@@ -1037,6 +1038,11 @@
           "shout": {
             "en": "Take a bow, both of you — BUKKE in 3 apiece makes it back-to-back draws and a round ten ties for December, with the champ's 14–3 lead unmoved. 🙇",
             "no": "Bukk og neig, begge to — BUKKE på 3 hver gir to uavgjorte på rad og runde ti for desember, mens mesterens 14–3-ledelse står urokkelig. 🙇"
+          } },
+        { "date": "Dec 28", "word": "BROER", "a": 4, "h": 5,
+          "shout": {
+            "en": "Arne builds the bridge first — BROER in 4 to Harald's 5 ends a two-tie lull and stretches the champ's December haul to 15–3, spread +14. 🌉",
+            "no": "Arne bygger BROER raskest — 4 forsøk mot Haralds 5 avslutter to uavgjorte på rad og øker mesterens desemberfangst til 15–3, med +14 i differanse. 🌉"
           } }
       ]
     }
