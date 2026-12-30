@@ -902,7 +902,8 @@
         "26": { "a": true,  "h": false },
         "27": { "a": false, "h": true },
         "28": { "a": true,  "h": false },
-        "29": { "a": true,  "h": true }
+        "29": { "a": true,  "h": true },
+        "30": { "a": true,  "h": true }
       },
       "games": [
         { "date": "Dec 1", "word": "KIKKE", "a": 5, "h": 4,
@@ -1049,6 +1050,11 @@
           "shout": {
             "en": "Harald runs rings round the champ — OVALT in 4 while Arne goes all the way round to 6, a fourth December win for the challenger: 15–4, spread +12. ⭕",
             "no": "Harald runder mesteren — OVALT på 4, mens Arne må helt rundt til 6 forsøk. Fjerde desemberseier til utfordreren: 15–4 og +12 i differanse. ⭕"
+          } },
+        { "date": "Dec 30", "word": "SØYLE", "a": 6, "h": 6,
+          "shout": {
+            "en": "Propped up at the very last — both need all 6 to raise SØYLE, an eleventh December tie with the champ's 15–4 lead still standing tall going into the final day. 🏛️",
+            "no": "Reddet i aller siste liten — begge må bruke alle 6 for å reise SØYLE. Det gir desembers ellevte uavgjort, og mesterens 15–4-ledelse står støtt foran siste dag. 🏛️"
           } }
       ]
     }
