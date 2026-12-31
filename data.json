@@ -872,7 +872,10 @@
     {
       "month": "2026-12",
       "title": "December 2026",
-      "resume": "",
+      "resume": {
+        "en": "Arne took December 15–4 with 12 ties, his second monthly title in a row. Harald won the opening day, but Arne went ahead on the 5th, never gave up the lead and clinched the crown on the 22nd, finishing with a +12 spread and a 3.9 average to Harald's 4.3. Harald had the last word in the Christmas calendar, though, winning the quiz 22–16.",
+        "no": "Arne vant desember 15–4 med 12 uavgjorte, og tok dermed sin andre månedstittel på rad. Harald vant åpningsdagen, men Arne gikk opp i ledelsen den 5., slapp den aldri og sikret kronen allerede den 22., med +12 i differanse og et snitt på 3,9 mot Haralds 4,3. Harald fikk likevel siste ord i julekalenderen og vant quizen 22–16."
+      },
       "quiz": {
         "1": { "a": false, "h": false },
         "2": { "a": false, "h": false },
@@ -903,7 +906,8 @@
         "27": { "a": false, "h": true },
         "28": { "a": true,  "h": false },
         "29": { "a": true,  "h": true },
-        "30": { "a": true,  "h": true }
+        "30": { "a": true,  "h": true },
+        "31": { "a": false, "h": true }
       },
       "games": [
         { "date": "Dec 1", "word": "KIKKE", "a": 5, "h": 4,
@@ -1055,6 +1059,11 @@
           "shout": {
             "en": "Propped up at the very last — both need all 6 to raise SØYLE, an eleventh December tie with the champ's 15–4 lead still standing tall going into the final day. 🏛️",
             "no": "Reddet i aller siste liten — begge må bruke alle 6 for å reise SØYLE. Det gir desembers ellevte uavgjort, og mesterens 15–4-ledelse står støtt foran siste dag. 🏛️"
+          } },
+        { "date": "Dec 31", "word": "GRAVE", "a": 3, "h": 3,
+          "shout": {
+            "en": "Both dig up GRAVE in 3 to bury 2026 with a twelfth December tie — Arne is champion 15–4, Harald takes the calendar quiz 22–16. Happy New Year! 🎆",
+            "no": "Begge graver frem GRAVE på 3 og begraver 2026 med desembers tolvte uavgjort — Arne er mester med 15–4, mens Harald vinner kalenderquizen 22–16. Godt nyttår! 🎆"
           } }
       ]
     }
