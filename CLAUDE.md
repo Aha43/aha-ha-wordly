@@ -18,7 +18,27 @@ index.html             ← GitHub Pages scoreboard (renders data.json, no build 
 advent.json            ← quiz questions for the December advent calendar
 scores/
   YYYY-MM.md           ← one file per season
+tools/
+  scores.mjs           ← standings, clinch maths and consistency checks (Node, no dependencies)
+  scores.test.mjs      ← its tests: node --test tools/scores.test.mjs
 ```
+
+## The checker — run it before every results commit
+
+`node tools/scores.mjs` validates `data.json` (5-letter words, repeated words,
+duplicate or skipped dates, scores, shoutouts, resumes, quiz doors), checks
+that every `scores/*.md` file and `README.md` agree with it line by line, and
+prints the current standings with games left and clinch status. It must end
+with `All checks passed.` before a results commit.
+
+- `node tools/scores.mjs precheck "Jan 2" WORD 4 3` — vet a result before
+  writing anything; `STOP` means ask Arne first.
+- `node tools/scores.mjs expected` — prints the leader line, table row, stats
+  block, README Latest and seasons row for the current season, ready to paste.
+
+Never work out standings or clinch scenarios in prose — report what the script
+prints. The `/log-result` skill (`.claude/skills/log-result/`) runs the whole
+routine in this order.
 
 The public page lives at https://aha43.github.io/aha-ha-wordly/ and renders
 entirely from `data.json` (stats are computed in the browser). `index.html` is
