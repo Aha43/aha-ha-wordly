@@ -1066,6 +1066,18 @@
             "no": "Begge graver frem GRAVE på 3 og begraver 2026 med desembers tolvte uavgjort — Arne er mester med 15–4, mens Harald vinner kalenderquizen 22–16. Godt nyttår! 🎆"
           } }
       ]
+    },
+    {
+      "month": "2027-01",
+      "title": "January 2027",
+      "resume": "",
+      "games": [
+        { "date": "Jan 1", "word": "TENKE", "a": 4, "h": 3,
+          "shout": {
+            "en": "Harald out-thinks the champ on day one — TENKE in 3 to Arne's 4 opens January and 2027 with a win for the challenger. 🧠",
+            "no": "Harald tenker raskest på årets første dag — TENKE på 3 mot Arnes 4 åpner januar og 2027 med seier til utfordreren. 🧠"
+          } }
+      ]
     }
   ]
 }
