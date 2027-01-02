@@ -7,15 +7,15 @@ X (failed) counts as 7. Spread = Harald − Arne attempts; positive means Arne u
 
 ## Latest
 
-**Jan 1 · TENKE** — Harald 3, Arne 4 → Harald wins
+**Jan 2 · FYRER** — Harald 4, Arne X → Harald wins
 
-**January 2027:** Arne 0 – Harald 1 (0 ties) · Spread −1 · Harald ahead on wins
+**January 2027:** Arne 0 – Harald 2 (0 ties) · Spread −4 · Harald ahead on wins
 
 ## Seasons
 
 | Season | Arne wins | Harald wins | Ties | Season spread | Champion |
 |--------|:---------:|:-----------:|:----:|:-------------:|----------|
-| [January 2027](scores/2027-01.md) | 0 | 1 | 0 | −1 (Harald) | ongoing |
+| [January 2027](scores/2027-01.md) | 0 | 2 | 0 | −4 (Harald) | ongoing |
 | [December 2026](scores/2026-12.md) | 15 | 4 | 12 | +12 (Arne) | Arne |
 | [November 2026](scores/2026-11.md) | 11 | 7 | 12 | +9 (Arne) | Arne |
 | [October 2026](scores/2026-10.md) | 5 | 11 | 15 | −9 (Harald) | Harald |
